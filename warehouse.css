@@ -1,0 +1,1199 @@
+/* =========================
+   RESET
+========================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+:root{
+
+    --bg:#060913;
+    --card:#0d1220;
+
+    --purple:#7857ff;
+    --blue:#00c8ff;
+    --cyan:#43f3ff;
+
+    --text:#ffffff;
+    --muted:#8f9ab8;
+
+    --border:
+    rgba(255,255,255,.08);
+
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+
+    font-family:'Inter',sans-serif;
+
+    background:var(--bg);
+
+    color:var(--text);
+
+    overflow-x:hidden;
+
+    min-height:100vh;
+
+    position:relative;
+}
+
+/* =========================
+   BACKGROUND
+========================= */
+
+.bg-grid{
+
+    position:fixed;
+
+    inset:0;
+
+    z-index:-3;
+
+    opacity:.25;
+
+    background-image:
+
+    linear-gradient(
+        rgba(255,255,255,.03) 1px,
+        transparent 1px
+    ),
+
+    linear-gradient(
+        90deg,
+        rgba(255,255,255,.03) 1px,
+        transparent 1px
+    );
+
+    background-size:
+    40px 40px;
+}
+
+.bg-glow{
+
+    position:fixed;
+
+    border-radius:50%;
+
+    filter:blur(120px);
+
+    pointer-events:none;
+
+    z-index:-2;
+}
+
+.glow-1{
+
+    width:500px;
+    height:500px;
+
+    top:-150px;
+    right:-100px;
+
+    background:
+    rgba(120,87,255,.35);
+}
+
+.glow-2{
+
+    width:450px;
+    height:450px;
+
+    left:-120px;
+    bottom:-150px;
+
+    background:
+    rgba(0,200,255,.18);
+}
+
+/* =========================
+   GLASS
+========================= */
+
+.glass{
+
+    position:relative;
+
+    background:
+    rgba(255,255,255,.04);
+
+    backdrop-filter:
+    blur(20px);
+
+    border:
+    1px solid rgba(255,255,255,.08);
+
+    box-shadow:
+    0 20px 40px rgba(0,0,0,.25);
+}
+
+.glass::after{
+
+    content:"";
+
+    position:absolute;
+
+    inset:0;
+
+    border-radius:inherit;
+
+    padding:1px;
+
+    background:
+    linear-gradient(
+        135deg,
+        rgba(120,87,255,.2),
+        rgba(0,200,255,.1),
+        transparent
+    );
+
+    -webkit-mask:
+    linear-gradient(#fff 0 0) content-box,
+    linear-gradient(#fff 0 0);
+
+    -webkit-mask-composite:xor;
+
+    mask-composite:exclude;
+
+    pointer-events:none;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+
+.navbar{
+
+    width:95%;
+
+    margin:25px auto;
+
+    padding:20px 30px;
+
+    border-radius:24px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:space-between;
+}
+
+.logo{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+}
+
+.logo-icon{
+
+    width:55px;
+    height:55px;
+
+    border-radius:18px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    background:
+    linear-gradient(
+        135deg,
+        var(--purple),
+        var(--blue)
+    );
+
+    box-shadow:
+    0 0 30px rgba(120,87,255,.4);
+}
+
+.logo-icon i{
+
+    font-size:22px;
+}
+
+.logo h2{
+
+    font-size:20px;
+
+    font-weight:700;
+}
+
+.logo span{
+
+    font-size:12px;
+
+    color:var(--muted);
+}
+
+.nav-links{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:10px;
+}
+
+.nav-links a{
+
+    text-decoration:none;
+
+    color:#c8d0ea;
+
+    padding:12px 18px;
+
+    border-radius:14px;
+
+    transition:.3s;
+}
+
+.nav-links a:hover{
+
+    background:
+    rgba(255,255,255,.05);
+}
+
+.nav-links a.active{
+
+    color:white;
+
+    background:
+    linear-gradient(
+        135deg,
+        rgba(120,87,255,.2),
+        rgba(0,200,255,.1)
+    );
+
+    border:
+    1px solid rgba(120,87,255,.25);
+}
+
+/* =========================
+   HERO
+========================= */
+
+.hero{
+
+    width:95%;
+
+    margin:auto;
+
+    text-align:center;
+
+    padding:80px 20px;
+}
+
+.hero-content{
+
+    max-width:900px;
+
+    margin:auto;
+}
+
+.hero-badge{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    padding:12px 20px;
+
+    border-radius:999px;
+
+    margin-bottom:25px;
+
+    background:
+    rgba(255,255,255,.05);
+
+    border:
+    1px solid rgba(255,255,255,.08);
+}
+
+.hero-badge i{
+
+    color:var(--cyan);
+}
+
+.hero h1{
+
+    font-size:68px;
+
+    line-height:1.05;
+
+    margin-bottom:25px;
+
+    font-weight:900;
+}
+
+.hero p{
+
+    max-width:760px;
+
+    margin:auto;
+
+    line-height:1.9;
+
+    color:var(--muted);
+}
+
+/* =========================
+   OVERVIEW STATS
+========================= */
+
+.overview{
+
+    width:95%;
+
+    margin:auto;
+
+    margin-bottom:35px;
+}
+
+.overview-grid{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(4,1fr);
+
+    gap:20px;
+}
+
+.overview-card{
+
+    padding:30px;
+
+    border-radius:30px;
+
+    text-align:center;
+
+    transition:.35s ease;
+}
+
+.overview-card:hover{
+
+    transform:
+    translateY(-8px);
+
+    box-shadow:
+    0 20px 50px
+    rgba(120,87,255,.15);
+}
+
+.overview-card i{
+
+    font-size:30px;
+
+    margin-bottom:20px;
+
+    background:
+    linear-gradient(
+        135deg,
+        var(--purple),
+        var(--blue)
+    );
+
+    -webkit-background-clip:text;
+
+    -webkit-text-fill-color:transparent;
+}
+
+.overview-card h2{
+
+    font-size:42px;
+
+    margin-bottom:10px;
+
+    font-weight:800;
+}
+
+.overview-card span{
+
+    color:var(--muted);
+
+    font-size:14px;
+}
+
+/* =========================
+   SECTION HEADER
+========================= */
+
+.section-header{
+
+    text-align:center;
+
+    margin-bottom:40px;
+}
+
+.section-header h2{
+
+    font-size:42px;
+
+    margin-bottom:12px;
+
+    font-weight:800;
+}
+
+.section-header p{
+
+    color:var(--muted);
+}
+
+/* =========================
+   WAREHOUSE NETWORK
+========================= */
+
+.warehouse-network{
+
+    width:95%;
+
+    margin:auto;
+
+    margin-bottom:40px;
+}
+
+.warehouse-grid{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(2,1fr);
+
+    gap:25px;
+}
+
+/* =========================
+   WAREHOUSE CARD
+========================= */
+
+.warehouse-card{
+
+    padding:30px;
+
+    border-radius:30px;
+
+    transition:.35s ease;
+
+    overflow:hidden;
+}
+
+.warehouse-card:hover{
+
+    transform:
+    translateY(-8px);
+
+    box-shadow:
+    0 25px 60px
+    rgba(120,87,255,.15);
+}
+
+.warehouse-top{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:25px;
+}
+
+.warehouse-icon{
+
+    width:65px;
+
+    height:65px;
+
+    border-radius:18px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    background:
+    linear-gradient(
+        135deg,
+        rgba(120,87,255,.2),
+        rgba(0,200,255,.15)
+    );
+}
+
+.warehouse-icon i{
+
+    font-size:24px;
+
+    color:white;
+}
+
+.warehouse-card h3{
+
+    font-size:28px;
+
+    margin-bottom:12px;
+
+    font-weight:700;
+}
+
+.warehouse-card p{
+
+    color:var(--muted);
+
+    line-height:1.8;
+
+    margin-bottom:25px;
+}
+
+/* =========================
+   STATUS BADGE
+========================= */
+
+.status{
+
+    padding:10px 16px;
+
+    border-radius:999px;
+
+    font-size:13px;
+
+    font-weight:600;
+}
+
+.status.active{
+
+    color:#75ffb8;
+
+    background:
+    rgba(117,255,184,.08);
+
+    border:
+    1px solid rgba(117,255,184,.2);
+}
+
+/* =========================
+   WAREHOUSE INFO
+========================= */
+
+.warehouse-info{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    margin-bottom:18px;
+}
+
+.warehouse-info span{
+
+    display:block;
+
+    color:var(--muted);
+
+    margin-bottom:6px;
+
+    font-size:13px;
+}
+
+.warehouse-info strong{
+
+    font-size:20px;
+}
+
+/* =========================
+   CAPACITY BAR
+========================= */
+
+.capacity-bar{
+
+    width:100%;
+
+    height:12px;
+
+    border-radius:999px;
+
+    overflow:hidden;
+
+    background:
+    rgba(255,255,255,.06);
+}
+
+.capacity-fill{
+
+    height:100%;
+
+    border-radius:999px;
+
+    background:
+    linear-gradient(
+        90deg,
+        var(--purple),
+        var(--blue)
+    );
+
+    box-shadow:
+    0 0 25px
+    rgba(120,87,255,.4);
+}
+
+.fill-85{
+
+    width:85%;
+}
+
+.fill-62{
+
+    width:62%;
+}
+
+.fill-48{
+
+    width:48%;
+}
+
+.fill-71{
+
+    width:71%;
+}
+
+/* =========================
+   ANALYTICS SECTION
+========================= */
+
+.analytics-section{
+
+    width:95%;
+
+    margin:auto;
+
+    margin-bottom:40px;
+}
+
+.analytics-grid{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(4,1fr);
+
+    gap:20px;
+}
+
+/* =========================
+   ANALYTICS CARD
+========================= */
+
+.analytics-card{
+
+    padding:30px;
+
+    border-radius:28px;
+
+    text-align:center;
+
+    transition:.35s ease;
+}
+
+.analytics-card:hover{
+
+    transform:
+    translateY(-8px);
+
+    box-shadow:
+    0 20px 50px
+    rgba(0,200,255,.12);
+}
+
+.analytics-card h3{
+
+    color:var(--muted);
+
+    margin-bottom:15px;
+
+    font-size:16px;
+
+    font-weight:500;
+}
+
+.analytics-card h2{
+
+    font-size:52px;
+
+    font-weight:800;
+
+    margin-bottom:10px;
+}
+
+.analytics-card span{
+
+    color:var(--muted);
+
+    font-size:14px;
+}
+
+/* =========================
+   CARD GLOW EFFECT
+========================= */
+
+.warehouse-card,
+.analytics-card{
+
+    position:relative;
+}
+
+.warehouse-card::before,
+.analytics-card::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:220px;
+
+    height:220px;
+
+    border-radius:50%;
+
+    background:
+    radial-gradient(
+        circle,
+        rgba(120,87,255,.12),
+        transparent 70%
+    );
+
+    top:-110px;
+
+    right:-110px;
+
+    pointer-events:none;
+}
+
+/* =========================
+   OPERATIONS SECTION
+========================= */
+
+.operations-section{
+
+    width:95%;
+
+    margin:auto;
+
+    margin-bottom:40px;
+}
+
+.operations-grid{
+
+    display:grid;
+
+    grid-template-columns:
+    2fr 1fr;
+
+    gap:25px;
+}
+
+/* =========================
+   OPERATIONS CARD
+========================= */
+
+.operations-card{
+
+    padding:30px;
+
+    border-radius:30px;
+}
+
+.operations-card h3{
+
+    font-size:24px;
+
+    margin-bottom:25px;
+}
+
+/* =========================
+   ACTIVITY LIST
+========================= */
+
+.activity-list{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:18px;
+}
+
+.activity-item{
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:space-between;
+
+    gap:15px;
+
+    padding:18px;
+
+    border-radius:18px;
+
+    background:
+    rgba(255,255,255,.03);
+
+    transition:.3s ease;
+}
+
+.activity-item:hover{
+
+    transform:
+    translateX(8px);
+
+    background:
+    rgba(255,255,255,.06);
+}
+
+.activity-dot{
+
+    width:12px;
+
+    height:12px;
+
+    border-radius:50%;
+
+    background:#43f3ff;
+
+    box-shadow:
+    0 0 15px #43f3ff;
+}
+
+.activity-item strong{
+
+    display:block;
+
+    margin-bottom:4px;
+}
+
+.activity-item p{
+
+    color:var(--muted);
+
+    font-size:14px;
+}
+
+.activity-item span{
+
+    color:var(--muted);
+
+    font-size:13px;
+
+    white-space:nowrap;
+}
+
+/* =========================
+   PERFORMANCE CARD
+========================= */
+
+.performance-card{
+
+    padding:30px;
+
+    border-radius:30px;
+}
+
+.performance-card h3{
+
+    margin-bottom:25px;
+
+    font-size:24px;
+}
+
+.performance-item{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:16px 0;
+
+    border-bottom:
+    1px solid rgba(255,255,255,.06);
+}
+
+.performance-item:last-child{
+
+    border-bottom:none;
+}
+
+.performance-item span{
+
+    color:var(--muted);
+}
+
+.performance-item strong{
+
+    font-size:20px;
+
+    color:#7affbf;
+}
+
+/* =========================
+   CTA SECTION
+========================= */
+
+.cta-section{
+
+    width:95%;
+
+    margin:auto;
+
+    margin-bottom:60px;
+}
+
+.cta-card{
+
+    padding:60px;
+
+    border-radius:35px;
+
+    text-align:center;
+
+    overflow:hidden;
+}
+
+.cta-card h2{
+
+    font-size:52px;
+
+    margin-bottom:20px;
+
+    font-weight:800;
+}
+
+.cta-card p{
+
+    max-width:700px;
+
+    margin:auto;
+
+    color:var(--muted);
+
+    line-height:1.9;
+
+    margin-bottom:30px;
+}
+
+.cta-card button{
+
+    border:none;
+
+    cursor:pointer;
+
+    color:white;
+
+    padding:16px 30px;
+
+    border-radius:16px;
+
+    font-size:16px;
+
+    font-weight:600;
+
+    background:
+    linear-gradient(
+        135deg,
+        var(--purple),
+        var(--blue)
+    );
+
+    transition:.3s ease;
+}
+
+.cta-card button:hover{
+
+    transform:
+    translateY(-4px);
+
+    box-shadow:
+    0 15px 35px
+    rgba(120,87,255,.35);
+}
+
+/* =========================
+   FADE ANIMATION
+========================= */
+
+.overview-card,
+.warehouse-card,
+.analytics-card,
+.operations-card,
+.performance-card,
+.cta-card{
+
+    animation:
+    fadeUp .8s ease forwards;
+}
+
+@keyframes fadeUp{
+
+    from{
+
+        opacity:0;
+
+        transform:
+        translateY(25px);
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:
+        translateY(0);
+    }
+}
+
+/* =========================
+   SCROLLBAR
+========================= */
+
+::-webkit-scrollbar{
+
+    width:10px;
+}
+
+::-webkit-scrollbar-track{
+
+    background:#080d18;
+}
+
+::-webkit-scrollbar-thumb{
+
+    border-radius:50px;
+
+    background:
+    linear-gradient(
+        var(--purple),
+        var(--blue)
+    );
+}
+
+/* =========================
+   RESPONSIVE 1200
+========================= */
+
+@media(max-width:1200px){
+
+    .overview-grid{
+
+        grid-template-columns:
+        repeat(2,1fr);
+    }
+
+    .analytics-grid{
+
+        grid-template-columns:
+        repeat(2,1fr);
+    }
+
+    .warehouse-grid{
+
+        grid-template-columns:1fr;
+    }
+
+    .operations-grid{
+
+        grid-template-columns:1fr;
+    }
+}
+
+/* =========================
+   RESPONSIVE 768
+========================= */
+
+@media(max-width:768px){
+
+    .navbar{
+
+        flex-direction:column;
+
+        gap:20px;
+    }
+
+    .nav-links{
+
+        flex-wrap:wrap;
+
+        justify-content:center;
+    }
+
+    .hero h1{
+
+        font-size:46px;
+    }
+
+    .overview-grid{
+
+        grid-template-columns:1fr;
+    }
+
+    .analytics-grid{
+
+        grid-template-columns:1fr;
+    }
+
+    .cta-card{
+
+        padding:35px 25px;
+    }
+
+    .cta-card h2{
+
+        font-size:34px;
+    }
+}
+
+/* =========================
+   RESPONSIVE 500
+========================= */
+
+@media(max-width:500px){
+
+    .hero h1{
+
+        font-size:36px;
+    }
+
+    .section-header h2{
+
+        font-size:30px;
+    }
+
+    .activity-item{
+
+        flex-direction:column;
+
+        align-items:flex-start;
+    }
+
+    .warehouse-info{
+
+        flex-direction:column;
+
+        gap:15px;
+    }
+}

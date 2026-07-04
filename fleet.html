@@ -1,0 +1,885 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>CargoFlow | Fleet Management</title>
+
+    <link rel="stylesheet"
+        href="fleet.css">
+
+    <link rel="preconnect"
+        href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+
+    <!-- BACKGROUND -->
+
+    <div class="bg-grid"></div>
+
+    <div class="bg-glow glow-1"></div>
+
+    <div class="bg-glow glow-2"></div>
+
+    <!-- NAVBAR -->
+
+    <nav class="navbar glass">
+
+        <div class="logo">
+
+            <div class="logo-icon">
+
+                <i class="fa-solid fa-truck-fast"></i>
+
+            </div>
+
+            <div>
+
+                <h2>nusantara haul logistis</h2>
+
+                <span>
+                    Fleet Management
+                </span>
+
+            </div>
+
+        </div>
+
+        <div class="nav-links">
+
+            <a href="index.html">
+                Dashboard
+            </a>
+
+            <a href="tracking.html">
+                Tracking
+            </a>
+
+            <a href="warehouse.html">
+                Warehouses
+            </a>
+
+            <a href="fleet.html"
+                class="active">
+                Fleet
+            </a>
+
+            <a href="contact.html">
+                Contact
+            </a>
+
+        </div>
+
+    </nav>
+
+    <!-- HERO -->
+
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <div class="hero-badge">
+
+                <i class="fa-solid fa-earth-americas"></i>
+
+                Global Transportation Network
+
+            </div>
+
+            <h1>
+
+                Smart Fleet
+                Operations Center
+
+            </h1>
+
+            <p>
+
+                Manage and monitor trucks,
+                cargo aircraft, and vessels
+                across international logistics
+                routes in real time.
+
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- OVERVIEW -->
+
+    <section class="overview">
+
+        <div class="overview-grid">
+
+            <div class="overview-card glass">
+
+                <i class="fa-solid fa-truck"></i>
+
+                <h2>2,450</h2>
+
+                <span>
+
+                    Active Units
+
+                </span>
+
+            </div>
+
+            <div class="overview-card glass">
+
+                <i class="fa-solid fa-globe"></i>
+
+                <h2>87</h2>
+
+                <span>
+
+                    Countries Covered
+
+                </span>
+
+            </div>
+
+            <div class="overview-card glass">
+
+                <i class="fa-solid fa-signal"></i>
+
+                <h2>99.2%</h2>
+
+                <span>
+
+                    Fleet Uptime
+
+                </span>
+
+            </div>
+
+            <div class="overview-card glass">
+
+                <i class="fa-solid fa-route"></i>
+
+                <h2>14K+</h2>
+
+                <span>
+
+                    Daily Deliveries
+
+                </span>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- FLEET TYPES -->
+
+    <section class="fleet-section">
+
+        <div class="section-header">
+
+            <h2>
+
+                Fleet Categories
+
+            </h2>
+
+            <p>
+
+                Transportation assets operating
+                across global logistics routes.
+
+            </p>
+
+        </div>
+
+        <div class="fleet-grid">
+
+            <!-- TRUCK FLEET -->
+
+<div class="fleet-card glass">
+
+    <div class="fleet-top">
+
+        <div class="fleet-icon">
+
+            <i class="fa-solid fa-truck"></i>
+
+        </div>
+
+        <span class="status active">
+
+            Active
+
+        </span>
+
+    </div>
+
+    <h3>
+
+        Ground Fleet
+
+    </h3>
+
+    <p>
+
+        Long-haul trucks and regional
+        delivery vehicles operating
+        across Asia and Europe.
+
+    </p>
+
+    <div class="fleet-stats">
+
+        <div>
+
+            <span>Units</span>
+
+            <strong>1,850</strong>
+
+        </div>
+
+        <div>
+
+            <span>Utilization</span>
+
+            <strong>89%</strong>
+
+        </div>
+
+    </div>
+
+    <div class="progress-bar">
+
+        <div class="progress-fill fill-89"></div>
+
+    </div>
+
+</div>
+
+<!-- AIR FLEET -->
+
+<div class="fleet-card glass">
+
+    <div class="fleet-top">
+
+        <div class="fleet-icon">
+
+            <i class="fa-solid fa-plane"></i>
+
+        </div>
+
+        <span class="status active">
+
+            Operational
+
+        </span>
+
+    </div>
+
+    <h3>
+
+        Air Fleet
+
+    </h3>
+
+    <p>
+
+        Cargo aircraft providing
+        high-speed international
+        freight transportation.
+
+    </p>
+
+    <div class="fleet-stats">
+
+        <div>
+
+            <span>Aircraft</span>
+
+            <strong>120</strong>
+
+        </div>
+
+        <div>
+
+            <span>Utilization</span>
+
+            <strong>76%</strong>
+
+        </div>
+
+    </div>
+
+    <div class="progress-bar">
+
+        <div class="progress-fill fill-76"></div>
+
+    </div>
+
+</div>
+
+<!-- SEA FLEET -->
+
+<div class="fleet-card glass">
+
+    <div class="fleet-top">
+
+        <div class="fleet-icon">
+
+            <i class="fa-solid fa-ship"></i>
+
+        </div>
+
+        <span class="status active">
+
+            Operational
+
+        </span>
+
+    </div>
+
+    <h3>
+
+        Sea Fleet
+
+    </h3>
+
+    <p>
+
+        International cargo vessels
+        handling large-volume freight
+        shipments worldwide.
+
+    </p>
+
+    <div class="fleet-stats">
+
+        <div>
+
+            <span>Vessels</span>
+
+            <strong>480</strong>
+
+        </div>
+
+        <div>
+
+            <span>Utilization</span>
+
+            <strong>82%</strong>
+
+        </div>
+
+    </div>
+
+    <div class="progress-bar">
+
+        <div class="progress-fill fill-82"></div>
+
+    </div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ANALYTICS -->
+
+<section class="analytics-section">
+
+    <div class="section-header">
+
+        <h2>
+
+            Fleet Analytics
+
+        </h2>
+
+        <p>
+
+            Operational performance
+            across transportation assets.
+
+        </p>
+
+    </div>
+
+    <div class="analytics-grid">
+
+        <div class="analytics-card glass">
+
+            <h3>
+
+                Truck Utilization
+
+            </h3>
+
+            <h2>
+
+                89%
+
+            </h2>
+
+            <span>
+
+                Ground Operations
+
+            </span>
+
+        </div>
+
+        <div class="analytics-card glass">
+
+            <h3>
+
+                Aircraft Utilization
+
+            </h3>
+
+            <h2>
+
+                76%
+
+            </h2>
+
+            <span>
+
+                Air Operations
+
+            </span>
+
+        </div>
+
+        <div class="analytics-card glass">
+
+            <h3>
+
+                Vessel Utilization
+
+            </h3>
+
+            <h2>
+
+                82%
+
+            </h2>
+
+            <span>
+
+                Maritime Operations
+
+            </span>
+
+        </div>
+
+        <div class="analytics-card glass">
+
+            <h3>
+
+                Fleet Availability
+
+            </h3>
+
+            <h2>
+
+                99.2%
+
+            </h2>
+
+            <span>
+
+                Global Network
+
+            </span>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- LIVE OPERATIONS -->
+
+<section class="operations-section">
+
+    <div class="section-header">
+
+        <h2>
+
+            Live Fleet Activity
+
+        </h2>
+
+        <p>
+
+            Real-time operational events
+            across the transportation network.
+
+        </p>
+
+    </div>
+
+    <div class="operations-grid">
+
+        <!-- ACTIVITY FEED -->
+
+        <div class="operations-card glass">
+
+            <h3>
+
+                Activity Feed
+
+            </h3>
+
+            <div class="activity-list">
+
+                <div class="activity-item">
+
+                    <div class="activity-dot"></div>
+
+                    <div>
+
+                        <strong>
+
+                            CF-2401
+
+                        </strong>
+
+                        <p>
+
+                            Departed Singapore Distribution Center
+
+                        </p>
+
+                    </div>
+
+                    <span>
+
+                        3 min ago
+
+                    </span>
+
+                </div>
+
+                <div class="activity-item">
+
+                    <div class="activity-dot"></div>
+
+                    <div>
+
+                        <strong>
+
+                            AF-103
+
+                        </strong>
+
+                        <p>
+
+                            Cargo aircraft landed in Dubai
+
+                        </p>
+
+                    </div>
+
+                    <span>
+
+                        9 min ago
+
+                    </span>
+
+                </div>
+
+                <div class="activity-item">
+
+                    <div class="activity-dot"></div>
+
+                    <div>
+
+                        <strong>
+
+                            VS-088
+
+                        </strong>
+
+                        <p>
+
+                            Vessel arrived at Hamburg Port
+
+                        </p>
+
+                    </div>
+
+                    <span>
+
+                        16 min ago
+
+                    </span>
+
+                </div>
+
+                <div class="activity-item">
+
+                    <div class="activity-dot"></div>
+
+                    <div>
+
+                        <strong>
+
+                            CF-1948
+
+                        </strong>
+
+                        <p>
+
+                            Scheduled maintenance started
+
+                        </p>
+
+                    </div>
+
+                    <span>
+
+                        24 min ago
+
+                    </span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- PERFORMANCE -->
+
+        <div class="performance-card glass">
+
+            <h3>
+
+                Fleet Performance
+
+            </h3>
+
+            <div class="performance-item">
+
+                <span>
+
+                    On-Time Delivery
+
+                </span>
+
+                <strong>
+
+                    98.8%
+
+                </strong>
+
+            </div>
+
+            <div class="performance-item">
+
+                <span>
+
+                    Active Routes
+
+                </span>
+
+                <strong>
+
+                    1,248
+
+                </strong>
+
+            </div>
+
+            <div class="performance-item">
+
+                <span>
+
+                    Maintenance Rate
+
+                </span>
+
+                <strong>
+
+                    2.1%
+
+                </strong>
+
+            </div>
+
+            <div class="performance-item">
+
+                <span>
+
+                    Fleet Efficiency
+
+                </span>
+
+                <strong>
+
+                    97.4%
+
+                </strong>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- MAINTENANCE -->
+
+<section class="maintenance-section">
+
+    <div class="section-header">
+
+        <h2>
+
+            Maintenance Overview
+
+        </h2>
+
+        <p>
+
+            Current service status
+            of transportation assets.
+
+        </p>
+
+    </div>
+
+    <div class="maintenance-grid">
+
+        <div class="maintenance-card glass">
+
+            <i class="fa-solid fa-truck"></i>
+
+            <h3>
+
+                Ground Fleet
+
+            </h3>
+
+            <h2>
+
+                96%
+
+            </h2>
+
+            <span>
+
+                Service Availability
+
+            </span>
+
+        </div>
+
+        <div class="maintenance-card glass">
+
+            <i class="fa-solid fa-plane"></i>
+
+            <h3>
+
+                Air Fleet
+
+            </h3>
+
+            <h2>
+
+                98%
+
+            </h2>
+
+            <span>
+
+                Service Availability
+
+            </span>
+
+        </div>
+
+        <div class="maintenance-card glass">
+
+            <i class="fa-solid fa-ship"></i>
+
+            <h3>
+
+                Sea Fleet
+
+            </h3>
+
+            <h2>
+
+                95%
+
+            </h2>
+
+            <span>
+
+                Service Availability
+
+            </span>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- CTA -->
+
+<section class="cta-section">
+
+    <div class="cta-card glass">
+
+        <h2>
+
+            Building The Future Of Logistics
+
+        </h2>
+
+        <p>
+
+            Our global fleet continues
+            expanding to deliver faster,
+            smarter, and more reliable
+            logistics solutions worldwide.
+
+        </p>
+
+        <button>
+
+            Explore Fleet Network
+
+        </button>
+
+    </div>
+
+</section>
+
+<script src="fleet.js"></script>
+
+</body>
+
+</html>
